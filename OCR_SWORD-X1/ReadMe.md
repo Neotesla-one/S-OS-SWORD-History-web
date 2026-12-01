@@ -15,4 +15,4 @@ SWORD-X1.d88に
 あくまでもAIによる読み取りテストですから雑誌記載のままです。
 
 # 使い方
-SWORD-X1.d88を立ち上げるとMASAKA Monitorのプロンプト>が出ます。>G1500 でSWORDが立ち上がります。
+SWORD-X1.d88を立ち上げるとMASAKA Monitorのプロンプト>が出ます。>J1500 でSWORDが立ち上がります。
