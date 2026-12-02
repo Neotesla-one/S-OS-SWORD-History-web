@@ -12,8 +12,8 @@ SWORD-X1_feb_8B00.d88に
 - DIO.BIN
 
 が入っています。
-SWORD-X1-1.BIN、DOS-1.BIN、SWORD-X1-2.BIN、DOS-2.BIN、 DIO.BIN とメモリにロードして
-開始番地$1500 終了番地$2CFF　実行アドレス$1500　格納アドレス&A000でセーブしたものが
+SWORD-X1-1.BIN、DOS-1.BIN、SWORD-X1-2.BIN、DOS-2.BIN、 DIO.BIN とメモリに読み込んで
+開始番地$1500 終了番地$2CFF　実行アドレス$1500　格納アドレス$A000でセーブしたものが
 SWORD-X1.BINになります。
 
 全て『Oh!MZ』1986年2月号からのAI-OCR読み取り由来のバイナリーとソースリストで、オリジナルと1バイトも違っていません。
