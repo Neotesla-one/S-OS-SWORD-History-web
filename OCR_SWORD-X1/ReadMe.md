@@ -1,4 +1,4 @@
-#SWORD-X1_feb_8B00.d88の内容
+# SWORD-X1_feb_8B00.d88の内容
 SWORD-X1_feb_8B00.d88に
 
 - MASAKA.Sys
