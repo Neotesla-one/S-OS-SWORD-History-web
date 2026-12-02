@@ -22,5 +22,5 @@ SWORD-X1.BINになります。
 
 # 使い方
 SWORD-X1.d88を立ち上げるとMASAKA Monitorのプロンプト>が出ます。
->J1500 でSWORDが立ち上がります。
+＞J1500 でSWORDが立ち上がります。
 ZEDAをロードして立ち上げ、SWORD-X1.ASCをロードしてアセンブルすると雑誌記事の再現ができます。
